@@ -1,0 +1,3 @@
+
+ALTER TABLE public.documents ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.document_collaborators ENABLE ROW LEVEL SECURITY;
